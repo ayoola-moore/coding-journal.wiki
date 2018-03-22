@@ -2,7 +2,7 @@
 _Literally, I have struggled with dispatching an action from an handleSubmit method when using a reduxForm. The normal way was using the mapDTP which I can access via props._
 
 ### LESSON LEARNT
-pass in dispatch as a parameter to your handleSubmit handler and return the dispatch. I am not sure If it's a method applicable to reduxForm alone to it's a generally method
+pass in dispatch as a parameter to your handleSubmit handler and return the dispatch. I am not sure If it's a method applicable to reduxForm alone to it's a general method
 
     **handleSubmit = (hotel, dispatch) => {**
         let roomArray = [];
