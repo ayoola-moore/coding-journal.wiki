@@ -3,9 +3,12 @@ _So I have separated the reducer for hotel search- one that shows the search res
 
 ### LESSON LEARNT
 I maintained a single result for all the searches, and also a single action with a dynamic parameter(routeTo), That way, they can be only one search result held in state, and the user has the option to chose where to route to, and that produced a simplified state which resulted in a simple component and a simple conditioner 
-`
+
+```
 // 0 is the id or value for all hotels
+
 let routeTo = hotelId == 0 ? routeLinks.search.hotels : hotelUrl            
+
 hotelPostRequest(
                 'SEARCH_ALL_HOTELS',
                 'https://staging.minebling.com/TamTamDevAPI/api/Hotels',
@@ -13,5 +16,5 @@ hotelPostRequest(
                 this.props.history,
                 routeTo
             )
-`
+```
 
